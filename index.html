@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Painel Admin</title>
+  <link rel="stylesheet" href="./styles.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+</head>
+
+<body>
+  <div class="dashboard">
+    <aside class="sidebar">
+      <div class="admin-header">
+        <img src="./imagens/projeto.png" alt="projeto" class="projeto-icon">
+        <h2>Admin</h2>
+      </div>
+      <ul class="fa-ul">
+        <li><i class="fa-li fa fa-home"></i>Home</li>
+        <li><i class="fa-li fa fa-user"></i>Perfil</li>
+        <li><i class="fa-li fa fa-envelope"></i>Mensagens</li>
+        <li><i class="fa-li fa fa-history"></i>Histórico</li>
+        <li><i class="fa-li fa fa-tasks"></i>Tarefa</li>
+        <li><i class="fa-li fa fa-users"></i>Comunidade</li>
+      </ul>
+      <div class="menu-extra">
+        <ul class="fa-ul">
+          <li><i class="fa-li fa fa-cog"></i>Configurações</li>
+          <li><i class="fa-li fa fa-life-ring"></i>Suporte</li>
+          <li><i class="fa-li fa fa-user-secret"></i>Privacidade</li>
+        </ul>
+      </div>
+    </aside>
+
+    <header class="header">
+      <div class="header-left">
+        <div class="search-bar">
+          <i class="fa fa-search"></i>
+          <input type="text" placeholder="Buscar...">
+        </div>
+        <div class="user-greeting">
+          <img src="./imagens/avatar.png" alt="Avatar do usuário" class="avatarlog">
+          <span class="username">Olá, <br> <b>Morgan Oakley (@morgan)</b></span>
+        </div>
+      </div>
+      <div class="header-right">
+        <div class="user-alert">
+          <img src="./imagens/alerta.png" alt="Alerta" class="alerta">
+          <img src="./imagens/avatar.png" alt="Avatar do usuário" class="avatar">
+          <span class="username">Morgan Oakley</span>
+        </div>
+        <div class="header-buttons">
+          <button class="action-btn">New</button>
+          <button class="action-btn">Upload</button>
+          <button class="action-btn">Share</button>
+        </div>
+      </div>
+    </header>
+
+    <main class="main-content">
+      <div class="column-left">
+        <section class="projects">
+          <h3>Seus Projetos</h3>
+          <div class="card-grid">
+            <div class="card">
+              <span class="card-title">Super Cool Project</span>
+              <p class="card-description">Sed tempus ut lacus ut scelerisque. Suspendisse sollicitudin velit erat, id
+                facilisis felis accumsan nec.</p>
+              <div class="card-icons">
+                <i class="fa fa-star"></i>
+                <i class="fa fa-eye"></i>
+                <i class="fa fa-link"></i>
+              </div>
+            </div>
+            <div class="card">
+              <span class="card-title">Less Cool Project</span>
+              <p class="card-description">Sed tempus ut lacus ut scelerisque. Suspendisse sollicitudin velit erat, id
+                facilisis felis accumsan nec.</p>
+              <div class="card-icons">
+                <i class="fa fa-star"></i>
+                <i class="fa fa-eye"></i>
+                <i class="fa fa-link"></i>
+              </div>
+            </div>
+            <div class="card">
+              <span class="card-title">Impossible App</span>
+              <p class="card-description">Sed tempus ut lacus ut scelerisque. Suspendisse sollicitudin velit erat, id
+                facilisis felis accumsan nec.</p>
+              <div class="card-icons">
+                <i class="fa fa-star"></i>
+                <i class="fa fa-eye"></i>
+                <i class="fa fa-link"></i>
+              </div>
+            </div>
+
+            <div class="card">
+              <span class="card-title">Easy Peasy App</span>
+              <p class="card-description">Sed tempus ut lacus ut scelerisque. Suspendisse sollicitudin velit erat, id
+                facilisis felis accumsan nec.</p>
+              <div class="card-icons">
+                <i class="fa fa-star"></i>
+                <i class="fa fa-eye"></i>
+                <i class="fa fa-link"></i>
+              </div>
+            </div>
+
+            <div class="card">
+              <span class="card-title">Ad Blocker</span>
+              <p class="card-description">Sed tempus ut lacus ut scelerisque. Suspendisse sollicitudin velit erat, id
+                facilisis felis accumsan nec.</p>
+              <div class="card-icons">
+                <i class="fa fa-star"></i>
+                <i class="fa fa-eye"></i>
+                <i class="fa fa-link"></i>
+              </div>
+            </div>
+            <div class="card">
+              <span class="card-title">Money Maker</span>
+              <p class="card-description">Sed tempus ut lacus ut scelerisque. Suspendisse sollicitudin velit erat, id
+                facilisis felis accumsan nec.</p>
+              <div class="card-icons">
+                <i class="fa fa-star"></i>
+                <i class="fa fa-eye"></i>
+                <i class="fa fa-link"></i>
+              </div>
+            </div>
+        </section>
+      </div>
+
+      <div class="column-right">
+        <section class="announcements">
+          <h3>Comunicados</h3>
+          <div class="announcement-card">Site Maintenance</div>
+          <div class="announcement-card">Community Share Day</div>
+          <div class="announcement-card">Updated Privacy Policy</div>
+        </section>
+
+        <section class="trending">
+          <h3>Em Alta</h3>
+
+          <div class="trending-item">
+            <img src="./imagens/logan.png" alt="Avatar do usuário" class="avatarlog">
+            <span><b>@logan</b> - Resume Builder</span>
+          </div>
+
+          <div class="trending-item">
+            <img src="./imagens/morgan.png" alt="Avatar do usuário" class="avatarlog">
+            <span><b>@morgan</b> - Life Changing App</span>
+          </div>
+
+          <div class="trending-item">
+            <img src="./imagens/alex.png" alt="Avatar do usuário" class="avatarlog">
+            <span><b>@alex</b> - Recipe App</span>
+          </div>
+
+          <div class="trending-item">
+            <img src="./imagens/jessica.png" alt="Avatar do usuário" class="avatarlog">
+            <span><b>@jessica</b> - Travel Tracker</span>
+          </div>
+        </section>
+      </div>
+    </main>
+  </div>
+</body>
+
+</html>
